@@ -1,0 +1,116 @@
+# ShopFlow API
+
+ShopFlow API is an e-commerce REST API built with Python and FastAPI. 
+The project aims to demonstrate backend development, 
+API testing, test automation, and performance testing using real-world 
+e-commerce scenarios.
+
+## Project Objectives
+
+- Build a RESTful API using FastAPI.
+- Follow clean architecture and industry-standard development practices.
+- Implement authentication and role-based authorization.
+- Support product, inventory, cart, and order management.
+- Enable API testing and automation using Postman.
+- Support automated testing.
+
+## Technology Stack
+
+### Core Technologies
+
+- Python 3.12
+- FastAPI
+- Uvicorn
+- uv — Python package and dependency management
+
+### Development Tools
+
+- Pytest — Automated testing
+- HTTPX — HTTP client and API testing
+- Ruff — Code linting and formatting
+- Git — Version control
+
+## Getting Started
+
+### Prerequisites
+
+Ensure that the following tools are installed:
+
+- Git
+- uv
+
+### Clone the Repository
+
+```bash
+git clone <repository-url>
+cd shopflow-api
+```
+
+### Set Up the Python Environment
+
+Install the required Python version:
+
+```bash
+uv python install 3.12
+```
+
+Install project dependencies:
+
+```bash
+uv sync --locked
+```
+
+Verify the Python version:
+
+```bash
+uv run python --version
+```
+
+## Running Tests
+
+Execute the automated tests:
+
+```bash
+uv run pytest
+```
+
+## Code Quality
+
+Run the linter:
+
+```bash
+uv run ruff check .
+```
+
+Check code formatting:
+
+```bash
+uv run ruff format --check .
+```
+
+Format the source code:
+
+```bash
+uv run ruff format .
+```
+
+## Project Status
+
+The project is currently under active development.
+
+- [x] Project planning and requirements
+- [x] Database and API design
+- [x] Python environment setup
+- [x] Dependency management
+- [ ] FastAPI application initialization
+- [ ] Database integration
+- [ ] Authentication and authorization
+- [ ] Product and inventory management
+- [ ] Cart and order management
+- [ ] API test automation
+- [ ] Performance testing
+- [ ] Deployment
+
+## Author
+
+[Ahmed Bashir](https://linkedin.com/in/ahmedbashir-dev)
