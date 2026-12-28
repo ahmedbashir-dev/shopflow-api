@@ -27,6 +27,8 @@ dist/
 # IDE configuration
 .idea/
 .vscode/
+idea/
+
 
 # Operating system files
 .DS_Store
