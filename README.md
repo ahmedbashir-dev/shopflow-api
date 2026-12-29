@@ -66,13 +66,33 @@ Verify the Python version:
 uv run python --version
 ```
 
-## Running Tests
-
-Execute the automated tests:
+## Running the Application
 
 ```bash
-uv run pytest
+uv run --locked uvicorn app.main:app --reload
 ```
+
+- Base URL: http://127.0.0.1:8000
+- Swagger UI: http://127.0.0.1:8000/docs
+- ReDoc: http://127.0.0.1:8000/redoc
+- OpenAPI: http://127.0.0.1:8000/openapi.json
+
+### Health Check
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | /health/live | Verify application liveness |
+
+```json
+{"status": "ok"}
+```
+
+## Running Automated Tests
+
+```bash
+uv run --locked python -m pytest -v
+```
+
 
 ## Code Quality
 
