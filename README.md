@@ -95,6 +95,29 @@ uv run --locked uvicorn app.main:app --reload
 - ReDoc: http://127.0.0.1:8000/redoc
 - OpenAPI: http://127.0.0.1:8000/openapi.json
 
+## Local PostgreSQL
+
+Prerequisites: Docker Engine or Docker Desktop and Docker Compose v2.
+
+Copy `.env.postgres.example` to `.env.postgres` if it does not exist.
+Set a strong local password in `POSTGRES_PASSWORD`.
+
+```bash
+docker compose --env-file .env.postgres up -d --wait
+docker compose --env-file .env.postgres ps
+```
+
+Default local connection: `127.0.0.1:5432`, database `shopflow`, user `shopflow`.
+
+Stop the infrastructure without deleting its persistent data:
+
+```bash
+docker compose --env-file .env.postgres down
+```
+
+Never commit the local credential file.
+The FastAPI application is not connected to PostgreSQL yet.
+
 ### Health Check
 
 | Method | Endpoint | Description |
