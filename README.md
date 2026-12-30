@@ -66,6 +66,24 @@ Verify the Python version:
 uv run python --version
 ```
 
+## Application Configuration
+
+Copy `.env.example` to `.env` for local development.
+
+```bash
+cp .env.example .env
+```
+
+| Variable | Default |
+|---|---|
+| SHOPFLOW_APP_NAME | ShopFlow API |
+| SHOPFLOW_ENVIRONMENT | development |
+| SHOPFLOW_DEBUG | false |
+| SHOPFLOW_DOCS_ENABLED | true |
+
+Runtime environment variables override dotenv values. Never commit `.env`.
+Restart the application after changing configuration.
+
 ## Running the Application
 
 ```bash
