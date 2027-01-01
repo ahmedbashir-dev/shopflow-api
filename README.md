@@ -118,6 +118,27 @@ docker compose --env-file .env.postgres down
 Never commit the local credential file.
 The FastAPI application is not connected to PostgreSQL yet.
 
+## Database Integration
+
+Set `SHOPFLOW_DATABASE_URL` in the ignored local `.env` using
+`postgresql+psycopg` and the published PostgreSQL host port.
+
+Start PostgreSQL with Docker Compose before running database operations.
+The default unit test suite does not require PostgreSQL.
+
+```bash
+uv run --locked python -m pytest -q
+```
+
+To run real database integration tests, create local `shopflow_test` and
+configure the ignored `.env.test` with its connection URL:
+
+```bash
+uv run --locked python -m pytest -m integration -v
+```
+
+Never commit actual database credentials.
+
 ### Health Check
 
 | Method | Endpoint | Description |

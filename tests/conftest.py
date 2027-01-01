@@ -15,6 +15,7 @@ def client() -> Iterator[TestClient]:
         environment="testing",
         debug=False,
         docs_enabled=True,
+        database_url=None,
     )
     with TestClient(create_app(settings)) as test_client:
         yield test_client
